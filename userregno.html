@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+    <body>
+        <h1>User Registration Form</h1>
+        <form action="index.html" method="get">
+            <div>
+            <label for="username">User Name</label>
+            <input name="username" id="username" type="text" placeholder="username"required>
+            </div>
+            <div>
+            <label for="regno">Registration Number</label>
+            <input name="regno" id="regno" type="text" placeholder="regno" required>
+            </div>
+
+            <div>
+            <label for="password">Password</label>
+            <input name="password" id="password" type="password" placeholder="password"required>
+            </div>
+
+            <div>
+            <label for="dob">Date Of Birth</label>
+            <input name="dob" id="dob" type="Date" required>
+            </div>
+
+            <div>
+            <label for="age">Age</label>
+            <input name="age" id="age" type="number" min="18" max="100" required>
+            </div>
+
+            <h2>Gender</h2>
+
+            <div>
+            <input name="gender" id="gender" type="radio" value="Male" required>
+            <label for="gender">Male</label>
+            </div>
+            <div>
+            <input name="gender" id="gender" type="radio" value="Female" required>
+            <label for="gender">Female</label>
+            </div>
+
+            <div>
+            <input name="gender" id="gender" type="radio" value="Transgender" required>
+            <label for="gender">Transgender</label>
+            </div>
+
+            <h2>State Name</h2>
+
+            <div>
+            <select name="state" id="state">
+            <option value="kar">Karnataka</option>
+            <option value="ap">Andhra Pradesh</option>
+            <option value="tn">Tamil Nadu</option>
+            <option value="ker">Kerala</option>
+            </select>
+            </div>
+
+            <h2>Courses Interested in</h2>
+
+            <div>
+            <input name="courses" id="courses" type="checkbox" value="Artificial Intelligence">
+            <label for="courses">Artificial Intelligence</label>
+            </div>
+
+            <div>
+            <input name="courses" id="courses" type="checkbox" value="Block-Chain Technology">
+            <label for="courses">Block-chain Technology</label>
+            </div>
+
+            <div>
+            <input name="courses" id="courses" type="checkbox" value="Data Scientist">
+            <label for="courses">Data Scientist</label>
+            </div>
+
+            <div>
+            <input name="courses" id="courses" type="checkbox" value="Bio-Technology">
+            <label for="courses">Bio-Technology</label>
+            </div>
+
+            <div>
+            <label for="email">E-mail</label>
+            <input name="email" id="email" type="email" required>
+            </div>
+
+            <div>
+            <label for="mobile no">Mobile Number</label>
+            <input name="mobile no" id="mobile no" type="tel" required>
+            </div>
+
+            <br/>
+
+            <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            <div>
+
+        </form>
+        <br/>
+        <a href="index.html">Main Page</a>
+    </body>
+</html>
